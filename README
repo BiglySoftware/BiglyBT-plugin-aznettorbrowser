@@ -57,7 +57,7 @@ Linux:
 #   disown "$!"
 	
     .\Browser\TorBrowser\Docs
-    .\Browser\TorBrowser\Tor
+    .\Browser\TorBrowser\Tor but leave the c++ library
     .\Browser\TorBrowser\Data\Tor
     .\Browser\TorBrowser\Data\Browser\profile.default\extensions\tor-launcher@torproject.org.xpi
     
